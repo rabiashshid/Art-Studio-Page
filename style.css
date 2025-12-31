@@ -1,0 +1,111 @@
+body{
+    background-image: linear-gradient(to right,rgb(255,0,0), rgb(47, 37, 231), rgb(14, 72, 248));
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 937px;
+}
+.nav-bar{
+    display: flex;
+    margin-left: 220px;
+    word-spacing: 10px;
+}
+ul{
+    display: flex;
+    list-style: none;
+    color: white;
+    margin-top: 45px;
+    font-size: 18px;
+}
+#logo{
+     color: white;
+     font-family: Arial, Helvetica, sans-serif;
+     font-size: 40px;
+}
+li{
+    margin-left: 280px;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+}
+.sign{
+    margin-left: 100px;
+}
+.sign1{
+    margin-left: 300px;
+}
+#nav-bar {
+      border: 1px solid white;
+      background-color: transparent;
+      padding: 8px 18px 8px 18px;
+      color: white;
+      font-size: 18px;
+      border-radius: 7px;
+      margin-top: -17px;
+      text-align: center;
+}
+img{
+    margin-right: 900px;
+    margin-top: 400px;
+    width: auto;
+    text-align: left;
+}
+#head{
+    color: red;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 46px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    padding-bottom: 10px;
+    text-align: center;
+    word-spacing: 50px;
+    margin-top: -600px;
+    margin-left: 900px;
+    font-weight: bolder;
+}
+.head1{
+    color: palevioletred;
+     font-family: Arial, Helvetica, sans-serif;
+    font-size: 46px;
+    letter-spacing: 40px;
+    text-transform: uppercase;
+    padding-bottom: 10px;
+    text-align: center;
+    word-spacing: 70px;
+    margin-bottom: -200px;
+    margin-left: 1000px;
+    font-weight: bolder;
+}
+#one{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+}
+#two{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    text-align: left;
+    margin-top: 200px;
+    white-space: pre-wrap;
+}
+img{
+    margin-top: -200px;
+    width: 800px;
+    height: 600px;
+    text-align: left;
+}
+#join{
+    background-color: yellow;
+    padding: 20px 10px 30px 20px;
+    color: rgba(128, 0, 128, 0.786);
+    font-size: 20px;
+    border: none;
+    border-radius: 3px;
+   margin: 70px 80px 70px 90px;
+}
+.section{
+     margin-top: 200px;
+     margin-left: 100px;
+}
+#two{
+     line-height: 2.8;
+}
